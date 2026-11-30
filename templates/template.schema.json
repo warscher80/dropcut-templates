@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://dropcut.app/schemas/template.v1.json",
-  "title": "DropCut Template v1",
+  "title": "TaktReel Template v1",
   "description": "Ein Reel-Template: Schnittpunkte relativ zu Beats, Übergänge, Text-Overlays und Länge. Wird remote geladen (templates/index.json) und lokal gegen diese Struktur geprüft.",
   "type": "object",
   "required": [

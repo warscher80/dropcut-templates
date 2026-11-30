@@ -1,6 +1,6 @@
-# DropCut templates
+# TaktReel templates
 
-Public, static catalog of Reel templates for the DropCut app.
+Public, static catalog of Reel templates for the TaktReel app.
 
 - Catalog: [templates/index.json](./templates/index.json)
 - Live URL: <https://warscher80.github.io/dropcut-templates/templates/index.json>
@@ -8,4 +8,4 @@ Public, static catalog of Reel templates for the DropCut app.
 - Music catalog (CC0 / CC BY excerpts, licenses + attribution per track): [music/index.json](./music/index.json)
 - Privacy policy: <https://warscher80.github.io/dropcut-templates/privacy/> · Support: <https://warscher80.github.io/dropcut-templates/support/> · Music credits: <https://warscher80.github.io/dropcut-templates/credits/>
 
-This repository contains the catalog JSON, previews, music excerpts and static info pages (no app source). The DropCut app loads the catalog on launch and falls back to bundled templates if a file is missing or invalid.
+This repository contains the catalog JSON, previews, music excerpts and static info pages (no app source). The TaktReel app loads the catalog on launch and falls back to bundled templates if a file is missing or invalid.
