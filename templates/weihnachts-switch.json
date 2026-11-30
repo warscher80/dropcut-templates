@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-11-30",
+  "trendWeek": "2026-W49",
+  "captions": {
+    "enabled": false,
+    "language": "de",
+    "style": "bold-center"
+  },
+  "id": "weihnachts-switch",
+  "name": "Weihnachts-Switch",
+  "icon": "🎄",
+  "tagline": "Alltag aus, Weihnachten an",
+  "description": "Zwei ruhige Alltags-Shots vom selben Platz, dann auf dem Drop der harte Switch: Blitz, warme Farben und schnelle Schnitte wie beim Baum-Aufstellen. Für Zuhause, Laden, Café oder Salon. Ca. 12 s.",
+  "tags": [
+    "weihnachten",
+    "switch",
+    "advent",
+    "trend"
+  ],
+  "source": "Reels-Trend „The switch to Christmas“ / „It's time“ (inmagic, Wochen ab 9.11. bis 30.11.2026): https://inmagic.ai/top-10-instagram-reels-to-try-this-week/ – dazu TikTok „The tree goes up“ (Postdom, 23.–29.11.2026): https://postdom.com/trends/popular-tiktok-songs",
+  "durationSec": {
+    "min": 8,
+    "target": 12,
+    "max": 15
+  },
+  "bpmRange": [
+    85,
+    140
+  ],
+  "idealBpm": 105,
+  "category": "before-after",
+  "clips": {
+    "min": 3,
+    "ideal": 7,
+    "max": 8
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1.2
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "look": "dim"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "clip": "same",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.2
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.5
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 1
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 11,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 13,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.25
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "warm"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Es ist so weit",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 7.5,
+      "position": "top",
+      "style": {
+        "sizePx": 100,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "slideUp",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "WEIHNACHTEN",
+      "startBeat": 8,
+      "lengthBeats": 6,
+      "position": "top",
+      "style": {
+        "sizePx": 130,
+        "color": "#FFD166",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FFB703",
+        "beatPulse": true
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1,
+    "look": "film",
+    "transitions": [
+      "whip",
+      "zoom",
+      "flash"
+    ],
+    "vignette": true
+  },
+  "stickers": [
+    {
+      "id": "star",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 0.2,
+      "startBeat": 8,
+      "lengthBeats": 8,
+      "beatPulse": true
+    },
+    {
+      "id": "sparkles",
+      "x": 0.2,
+      "y": 0.7,
+      "size": 0.22,
+      "startBeat": 10,
+      "lengthBeats": 8,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "mirror-lake",
+  "previewUrl": "previews/weihnachts-switch.mp4",
+  "thumbnailUrl": "previews/weihnachts-switch.jpg",
+  "previewDurationSec": 10.9
+}

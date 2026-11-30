@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-11-30",
+  "trendWeek": "2026-W49",
+  "captions": {
+    "enabled": false,
+    "language": "de",
+    "style": "bold-center"
+  },
+  "id": "fuenf-phasen",
+  "name": "5 Phasen",
+  "icon": "🌀",
+  "tagline": "Von entspannt zu Chaos",
+  "description": "Hook „5 Phasen von …“, dann fünf nummerierte Clips, die immer schneller und wilder werden – Phase 5 ist ein zerhackter Clip mit Wackeln und Glitch. Für Saisonstress, Job, Familie, Training. Ca. 12 s.",
+  "tags": [
+    "phasen",
+    "stufen",
+    "relatable",
+    "trend"
+  ],
+  "source": "Reels-Trend „5 stages of being …“ (inmagic, Woche 30.11.2026, aus mind. zwei Trendberichten): https://inmagic.ai/top-10-instagram-reels-to-try-this-week/",
+  "durationSec": {
+    "min": 8,
+    "target": 12,
+    "max": 15
+  },
+  "bpmRange": [
+    95,
+    145
+  ],
+  "idealBpm": 115,
+  "category": "hook",
+  "clips": {
+    "min": 3,
+    "ideal": 6,
+    "max": 6
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 4,
+    "fadeOutSec": 0.8
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.4
+        }
+      ]
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 3,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.3
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 15,
+      "lengthBeats": 3,
+      "clip": "next",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.7
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ],
+      "look": "vivid",
+      "speed": 1.4
+    },
+    {
+      "startBeat": 18,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 1
+        },
+        {
+          "type": "shake",
+          "intensity": 0.9
+        }
+      ],
+      "look": "vivid",
+      "speed": 1.6
+    },
+    {
+      "startBeat": 19,
+      "lengthBeats": 1,
+      "clip": "same",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 1
+        }
+      ],
+      "look": "vivid",
+      "speed": 1.6
+    },
+    {
+      "startBeat": 20,
+      "lengthBeats": 1,
+      "clip": "same",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.9
+        },
+        {
+          "type": "shake",
+          "intensity": 1
+        }
+      ],
+      "look": "vivid",
+      "speed": 1.8
+    },
+    {
+      "startBeat": 21,
+      "lengthBeats": 1,
+      "clip": "same",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 1
+        }
+      ],
+      "look": "vivid",
+      "speed": 2
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "5 Phasen im Dezember",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "sizePx": 100,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "PHASE 1",
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "pop"
+      }
+    },
+    {
+      "text": "PHASE 2",
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "pop"
+      }
+    },
+    {
+      "text": "PHASE 3",
+      "startBeat": 12,
+      "lengthBeats": 3,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "pop"
+      }
+    },
+    {
+      "text": "PHASE 4",
+      "startBeat": 15,
+      "lengthBeats": 3,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "pop"
+      }
+    },
+    {
+      "text": "PHASE 5",
+      "startBeat": 18,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FF3B30",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FF3B30",
+        "beatPulse": true
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1.1,
+    "transitions": [
+      "glitch",
+      "rgbsplit",
+      "whip"
+    ]
+  },
+  "stickers": [
+    {
+      "id": "omg",
+      "x": 0.78,
+      "y": 0.66,
+      "size": 0.24,
+      "startBeat": 18,
+      "lengthBeats": 4,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "nobody-knows",
+  "previewUrl": "previews/fuenf-phasen.mp4",
+  "thumbnailUrl": "previews/fuenf-phasen.jpg",
+  "previewDurationSec": 11.33
+}

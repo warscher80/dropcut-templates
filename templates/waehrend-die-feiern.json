@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-11-30",
+  "trendWeek": "2026-W49",
+  "captions": {
+    "enabled": false,
+    "language": "de",
+    "style": "bold-center"
+  },
+  "id": "waehrend-die-feiern",
+  "name": "Während die feiern",
+  "icon": "🌙",
+  "tagline": "Grind-Montage im Atem-Rhythmus",
+  "description": "Dunkle, ruhige Hustle-Montage: Hook oben, dann alle zwei Beats ein neuer Clip mit kleinem Zoom-Puls – Training, Arbeit, Lernen oder ganz banale Hausarbeit, extra dramatisch. Ca. 12–14 s.",
+  "tags": [
+    "grind",
+    "hustle",
+    "motivation",
+    "trend"
+  ],
+  "source": "Reels/TikTok-Trend „While they're out partying btw“ (Virlo, Woche bis 30.11.2026, 162 Creator): https://virlo.ai/instagram-trends – Beispiel auf X: https://x.com/CorrupdateNews/status/2122814524147527839",
+  "durationSec": {
+    "min": 8,
+    "target": 13,
+    "max": 16
+  },
+  "bpmRange": [
+    80,
+    130
+  ],
+  "idealBpm": 105,
+  "category": "beat",
+  "clips": {
+    "min": 4,
+    "ideal": 10,
+    "max": 11
+  },
+  "music": {
+    "startAt": "bestSection",
+    "dropAtBeat": 4,
+    "fadeOutSec": 1.5
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.3
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 6,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.35
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.35
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.35
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 18,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.35
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 20,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 22,
+      "lengthBeats": 2,
+      "clip": "best",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.35
+        }
+      ],
+      "look": "dim"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Während die anderen feiern",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 6,
+      "position": "top",
+      "style": {
+        "sizePx": 92,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "btw",
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "position": "bottom",
+      "style": {
+        "sizePx": 80,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "slideUp"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.9,
+    "look": "bwpunch",
+    "transitions": [
+      "blur",
+      "fade"
+    ],
+    "vignette": true,
+    "grain": true,
+    "dropHit": false
+  },
+  "suggestedTrackId": "tlc-trap",
+  "previewUrl": "previews/waehrend-die-feiern.mp4",
+  "thumbnailUrl": "previews/waehrend-die-feiern.jpg",
+  "previewDurationSec": 14.6
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 3,
-  "updatedAt": "2026-11-24",
+  "version": 4,
+  "updatedAt": "2026-11-30",
   "templates": [
     {
       "id": "beat-sync-montage",
@@ -20,6 +20,16 @@
       "category": "before-after",
       "previewUrl": "previews/before-after.mp4",
       "thumbnailUrl": "previews/before-after.jpg"
+    },
+    {
+      "id": "fuenf-phasen",
+      "name": "5 Phasen",
+      "file": "fuenf-phasen.json",
+      "updatedAt": "2026-11-30",
+      "category": "hook",
+      "previewUrl": "previews/fuenf-phasen.mp4",
+      "thumbnailUrl": "previews/fuenf-phasen.jpg",
+      "trendWeek": "2026-W49"
     },
     {
       "id": "gefuehl-slow-reveal",
@@ -87,6 +97,26 @@
       "previewUrl": "previews/velocity-edit.mp4",
       "thumbnailUrl": "previews/velocity-edit.jpg",
       "trendWeek": "2026-W48"
+    },
+    {
+      "id": "waehrend-die-feiern",
+      "name": "Während die feiern",
+      "file": "waehrend-die-feiern.json",
+      "updatedAt": "2026-11-30",
+      "category": "beat",
+      "previewUrl": "previews/waehrend-die-feiern.mp4",
+      "thumbnailUrl": "previews/waehrend-die-feiern.jpg",
+      "trendWeek": "2026-W49"
+    },
+    {
+      "id": "weihnachts-switch",
+      "name": "Weihnachts-Switch",
+      "file": "weihnachts-switch.json",
+      "updatedAt": "2026-11-30",
+      "category": "before-after",
+      "previewUrl": "previews/weihnachts-switch.mp4",
+      "thumbnailUrl": "previews/weihnachts-switch.jpg",
+      "trendWeek": "2026-W49"
     }
   ]
 }
