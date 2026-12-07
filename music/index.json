@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 10,
- "updatedAt": "2026-11-24T08:06:12.435Z",
+ "version": 11,
+ "updatedAt": "2026-12-07T08:52:04.634Z",
  "tracks": [
   {
    "id": "drift-phonk",
@@ -134,7 +134,7 @@
    "attribution": "Music: \"Drift Phonk Beat By JH\" by Johnnie_Holiday (https://freesound.org/people/Johnnie_Holiday/sounds/704714), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: shortened, loudness adjusted.",
    "attributionRequired": true,
    "sourceUrl": "https://freesound.org/people/Johnnie_Holiday/sounds/704714",
-   "trendWeek": "2026-W48"
+   "trendWeek": "2026-W50"
   },
   {
    "id": "drift-phonk-sped-up",
@@ -441,7 +441,8 @@
    },
    "attribution": "Music: \"[FREE] TRAP Type Beat - Dark Time\" by tenxsound (https://freesound.org/people/tenxsound/sounds/703568), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Changes: shortened, loudness adjusted.",
    "attributionRequired": false,
-   "sourceUrl": "https://freesound.org/people/tenxsound/sounds/703568"
+   "sourceUrl": "https://freesound.org/people/tenxsound/sounds/703568",
+   "trendWeek": "2026-W50"
   },
   {
    "id": "hard-trap",
@@ -1513,7 +1514,7 @@
    "attribution": "Music: \"EDM Drop 121bpm\" by Johnnie_Holiday (https://freesound.org/people/Johnnie_Holiday/sounds/570784), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: shortened, loudness adjusted.",
    "attributionRequired": true,
    "sourceUrl": "https://freesound.org/people/Johnnie_Holiday/sounds/570784",
-   "trendWeek": "2026-W48"
+   "trendWeek": "2026-W50"
   },
   {
    "id": "edm-sample",
@@ -1834,7 +1835,8 @@
    },
    "attribution": "Music: \"House Music Instrumental\" by Antti Luode (https://commons.wikimedia.org/wiki/File:House_Music_Instrumental_(Antti_Luode).mp3), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Changes: shortened, loudness adjusted.",
    "attributionRequired": true,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_Music_Instrumental_(Antti_Luode).mp3"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_Music_Instrumental_(Antti_Luode).mp3",
+   "trendWeek": "2026-W50"
   },
   {
    "id": "retrowave",
@@ -1969,7 +1971,8 @@
    },
    "attribution": "Music: \"Retrowave\" by Raspberrymusic (https://commons.wikimedia.org/wiki/File:Raspberrymusic_-_Retrowave.ogg), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: shortened, loudness adjusted.",
    "attributionRequired": true,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raspberrymusic_-_Retrowave.ogg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raspberrymusic_-_Retrowave.ogg",
+   "trendWeek": "2026-W50"
   },
   {
    "id": "future-bass",
@@ -3829,7 +3832,7 @@
    "attribution": "Music: \"Punk | Hyperpop Music\" by kontraamusic (https://freesound.org/people/kontraamusic/sounds/791237), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Changes: shortened, loudness adjusted.",
    "attributionRequired": false,
    "sourceUrl": "https://freesound.org/people/kontraamusic/sounds/791237",
-   "trendWeek": "2026-W48"
+   "trendWeek": "2026-W50"
   },
   {
    "id": "kemet-afro",
