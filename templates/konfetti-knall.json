@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-07",
+  "trendWeek": "2026-W50",
+  "captions": {
+    "enabled": false,
+    "language": "de",
+    "style": "bold-center"
+  },
+  "id": "konfetti-knall",
+  "name": "Konfetti-Knall",
+  "icon": "🎉",
+  "tagline": "Spannung aufbauen, Knall auf dem Drop",
+  "description": "Zwei Shots Vorfreude, dann genau auf dem Drop der Konfetti- oder Party-Popper-Knall mit Blitz und Wackeln, danach Schnitte auf jedes Klatschen und am Ende das Making-of oder der Fail. Für Feiern, Geburtstage, Silvester, Eröffnungen. Ca. 12 s.",
+  "tags": [
+    "konfetti",
+    "party",
+    "boom clap",
+    "silvester",
+    "trend"
+  ],
+  "source": "TikTok/Reels-Trend „Boom Clap confetti pop“ (Charli XCX, Virlo, Woche bis 7.12.2026, 160 Creator, Top-Video 25 Mio. Views): https://virlo.ai/trends/ – auch auf X: https://x.com/Run_It_Ofc/status/2129553853943074995",
+  "durationSec": {
+    "min": 9,
+    "target": 12,
+    "max": 15
+  },
+  "bpmRange": [
+    85,
+    130
+  ],
+  "idealBpm": 96,
+  "category": "beat",
+  "clips": {
+    "min": 3,
+    "ideal": 7,
+    "max": 8
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1.2
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "look": "warm"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "clip": "same",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.25
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.5
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 1
+        },
+        {
+          "type": "shake",
+          "intensity": 0.7
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.7
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.3
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 13,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "vivid"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Warte auf den Knall",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 7.5,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 100,
+        "animation": "slideUp",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "BOOM",
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "position": "top",
+      "style": {
+        "color": "#FFD166",
+        "strokeColor": "#000000",
+        "sizePx": 170,
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FFB703"
+      }
+    },
+    {
+      "text": "CLAP",
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 170,
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#25F4EE"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1.1,
+    "look": "vibrant",
+    "transitions": [
+      "flash",
+      "zoom",
+      "whip"
+    ]
+  },
+  "stickers": [
+    {
+      "id": "sparkles",
+      "x": 0.22,
+      "y": 0.3,
+      "size": 0.22,
+      "startBeat": 8,
+      "lengthBeats": 8,
+      "beatPulse": true
+    },
+    {
+      "id": "star",
+      "x": 0.8,
+      "y": 0.7,
+      "size": 0.18,
+      "startBeat": 10,
+      "lengthBeats": 6,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "retrowave",
+  "previewUrl": "previews/konfetti-knall.mp4",
+  "thumbnailUrl": "previews/konfetti-knall.jpg",
+  "previewDurationSec": 11.83
+}

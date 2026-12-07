@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-07",
+  "trendWeek": "2026-W50",
+  "captions": {
+    "enabled": false,
+    "language": "de",
+    "style": "bold-center"
+  },
+  "id": "wearing-vs-styling",
+  "name": "Anziehen vs. Stylen",
+  "icon": "👗",
+  "tagline": "Basic-Outfit, dann auf dem Beat voll gestylt",
+  "description": "Erst das schlichte Outfit (Anziehen), dann auf dem Drop der Switch zum selben Look mit Schmuck, Jacke, Tasche und Schuhen (Stylen), danach schnelle Detail-Schnitte. Für Mode, Friseur, Deko oder Produkt-Upgrades. Ca. 11 s.",
+  "tags": [
+    "mode",
+    "outfit",
+    "wearing vs styling",
+    "transformation",
+    "trend"
+  ],
+  "source": "TikTok/Reels-Trend „Wearing vs Styling“ (Virlo, Woche bis 7.12.2026, 20,5 Mio. Views): https://virlo.ai/trends/ – auch auf X: https://x.com/iyaaamaaf/status/2129827179097972823",
+  "durationSec": {
+    "min": 8,
+    "target": 11,
+    "max": 15
+  },
+  "bpmRange": [
+    95,
+    140
+  ],
+  "idealBpm": 120,
+  "category": "before-after",
+  "clips": {
+    "min": 2,
+    "ideal": 6,
+    "max": 8
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "look": "none"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "clip": "same",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.2
+        }
+      ],
+      "look": "none"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.5
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 1
+        },
+        {
+          "type": "shake",
+          "intensity": 0.4
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 11,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "vivid"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 13,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.25
+      },
+      "look": "vivid"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "vivid"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "vivid"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Anziehen vs.",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 7.5,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 120,
+        "animation": "slideUp",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "STYLEN",
+      "startBeat": 8,
+      "lengthBeats": 6,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 140,
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FF4FD8",
+        "beatPulse": true
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1,
+    "look": "vibrant",
+    "transitions": [
+      "whip",
+      "zoom",
+      "flash"
+    ]
+  },
+  "stickers": [
+    {
+      "id": "sparkles",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 0.2,
+      "startBeat": 8,
+      "lengthBeats": 8,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "edm-drop",
+  "previewUrl": "previews/wearing-vs-styling.mp4",
+  "thumbnailUrl": "previews/wearing-vs-styling.jpg",
+  "previewDurationSec": 9.93
+}

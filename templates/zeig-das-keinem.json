@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-07",
+  "trendWeek": "2026-W50",
+  "captions": {
+    "enabled": false,
+    "language": "de",
+    "style": "bold-center"
+  },
+  "id": "zeig-das-keinem",
+  "name": "Zeig das keinem",
+  "icon": "🤫",
+  "tagline": "Verbots-Hook, dann harter Phonk-Drop",
+  "description": "Ein Shot mit dem Verbots-Hook (z. B. ZEIG DAS BLOSS KEINEM BAYERN-FAN), dann auf dem Drop Glitch und schnelle Ein-Beat-Schnitte in Schwarz-Weiß mit Punch. Für Sport, Autos, Essen, Fan-Content. Ca. 11 s.",
+  "tags": [
+    "hook",
+    "phonk",
+    "fan",
+    "trend"
+  ],
+  "source": "Reels-Trend „Don't let a fanatic see this“ / „Don't show this to…“ (Virlo, Woche bis 7.12.2026, 66 Creator, Sound PHANTOM LIQUID DESIRE): https://virlo.ai/instagram-trends",
+  "durationSec": {
+    "min": 8,
+    "target": 11,
+    "max": 15
+  },
+  "bpmRange": [
+    100,
+    160
+  ],
+  "idealBpm": 135,
+  "category": "hook",
+  "clips": {
+    "min": 3,
+    "ideal": 9,
+    "max": 12
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 8,
+    "fadeOutSec": 0.8
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 8,
+      "clip": "best",
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.15
+        }
+      ],
+      "look": "dim"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 1
+        },
+        {
+          "type": "shake",
+          "intensity": 0.6
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.7
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 11,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.25
+      },
+      "look": "bw"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.7
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 13,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "bw"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.7
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 15,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.25
+      },
+      "look": "vivid"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.7
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 17,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "bw"
+    },
+    {
+      "startBeat": 18,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "vivid"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Zeig das bloss keinem Fan",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 7.75,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 100,
+        "animation": "pop",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "ZU SPÄT",
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "color": "#FF3B3B",
+        "strokeColor": "#000000",
+        "sizePx": 150,
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FF3B3B",
+        "beatPulse": true
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1.2,
+    "look": "bwpunch",
+    "transitions": [
+      "glitch",
+      "rgbsplit",
+      "whip"
+    ],
+    "grain": true,
+    "vignette": true
+  },
+  "suggestedTrackId": "dark-time",
+  "previewUrl": "previews/zeig-das-keinem.mp4",
+  "thumbnailUrl": "previews/zeig-das-keinem.jpg",
+  "previewDurationSec": 10.3
+}
