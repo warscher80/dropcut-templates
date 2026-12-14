@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 5,
-  "updatedAt": "2026-12-07",
+  "version": 6,
+  "updatedAt": "2026-12-14",
   "templates": [
     {
       "id": "beat-sync-montage",
@@ -147,6 +147,26 @@
       "previewUrl": "previews/zeig-das-keinem.mp4",
       "thumbnailUrl": "previews/zeig-das-keinem.jpg",
       "trendWeek": "2026-W50"
+    },
+    {
+      "id": "zeitlupen-moment",
+      "name": "Zeitlupen-Moment",
+      "file": "zeitlupen-moment.json",
+      "updatedAt": "2026-12-14",
+      "category": "velocity",
+      "previewUrl": "previews/zeitlupen-moment.mp4",
+      "thumbnailUrl": "previews/zeitlupen-moment.jpg",
+      "trendWeek": "2026-W51"
+    },
+    {
+      "id": "zusammen-gross-geworden",
+      "name": "Zusammen groß geworden",
+      "file": "zusammen-gross-geworden.json",
+      "updatedAt": "2026-12-14",
+      "category": "slideshow",
+      "previewUrl": "previews/zusammen-gross-geworden.mp4",
+      "thumbnailUrl": "previews/zusammen-gross-geworden.jpg",
+      "trendWeek": "2026-W51"
     }
   ]
 }

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-14",
+  "trendWeek": "2026-W51",
+  "id": "zeitlupen-moment",
+  "name": "Zeitlupen-Moment",
+  "icon": "🎤",
+  "tagline": "Du ganz ruhig, um dich herum Leben – in Zeitlupe",
+  "description": "Für den Slow-Motion-Trend wie im Musikvideo: ein langer Hauptclip (du singst mit, schaust in die Kamera, alle anderen laufen weiter) in durchgehender Zeitlupe, weiche Überblendungen, verträumter Film-Look. Funktioniert schon mit 1–3 Clips. Ca. 15 s.",
+  "tags": [
+    "slow motion",
+    "zeitlupe",
+    "lip sync",
+    "musikvideo",
+    "trend"
+  ],
+  "source": "TikTok/Reels-Trend Slow-Motion „I'm With You“ (Avril Lavigne), ca. 170 Creator in 7 Tagen, Top-Video ca. 11 Mio. Views (Stand 13.12.2026): https://trendrundown.com/x/whats-trending-on-tiktok-right-now – auch auf X: https://x.com/i/status/2131753723621781693",
+  "durationSec": {
+    "min": 10,
+    "target": 15,
+    "max": 20
+  },
+  "bpmRange": [
+    65,
+    95
+  ],
+  "idealBpm": 76,
+  "category": "velocity",
+  "clips": {
+    "min": 1,
+    "ideal": 2,
+    "max": 3
+  },
+  "music": {
+    "startAt": "bestSection",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1.5
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 8,
+      "clip": "best",
+      "speed": 0.5,
+      "look": "cool"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "clip": "same",
+      "speed": 0.4,
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "cool"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 4,
+      "clip": "next",
+      "speed": 0.5,
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.75
+      },
+      "look": "cool"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "best",
+      "speed": 0.4,
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.75
+      },
+      "look": "warm"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Ich bin ganz bei mir, alle anderen machen weiter",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 7.5,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 92,
+        "animation": "slideUp",
+        "preset": "box"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.4,
+    "look": "film",
+    "transitions": [
+      "fade",
+      "blur"
+    ],
+    "beatZoom": false,
+    "dropHit": false,
+    "speedRamp": false,
+    "vignette": true,
+    "grain": true
+  },
+  "suggestedTrackId": "lofi-slowed-reverb",
+  "previewUrl": "previews/zeitlupen-moment.mp4",
+  "thumbnailUrl": "previews/zeitlupen-moment.jpg",
+  "previewDurationSec": 15.93
+}

@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-14",
+  "trendWeek": "2026-W51",
+  "id": "zusammen-gross-geworden",
+  "name": "Zusammen groß geworden",
+  "icon": "🥹",
+  "tagline": "Jahre zusammen, Gesicht für Gesicht",
+  "description": "Fotos oder Clips von dir und deinem Partner, Kind oder besten Freund in zeitlicher Reihenfolge: weiche Überblendungen, warmer Film-Look, am Ende das Bild von heute. Clips einfach von alt nach neu auswählen. Ca. 15 s.",
+  "tags": [
+    "baby faces",
+    "nostalgie",
+    "paar",
+    "familie",
+    "freunde",
+    "trend"
+  ],
+  "source": "TikTok-Trend „Losing our baby faces together“ (neu in der Woche bis 13.12.2026, ca. 180 Creator laut Virlo): https://trendrundown.com/x/whats-trending-on-tiktok-right-now – Virlo: https://virlo.ai/instagram-trends",
+  "durationSec": {
+    "min": 10,
+    "target": 15,
+    "max": 20
+  },
+  "bpmRange": [
+    70,
+    100
+  ],
+  "idealBpm": 86,
+  "category": "slideshow",
+  "clips": {
+    "min": 4,
+    "ideal": 10,
+    "max": 10
+  },
+  "music": {
+    "startAt": "bestSection",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1.5
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "next",
+      "look": "warm"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 6,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.4
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 18,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.5
+      },
+      "look": "vivid"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Wie wir zusammen unsere Babygesichter verloren",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 7.5,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 92,
+        "animation": "slideUp",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "Und heute",
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 120,
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FFC8A2"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.5,
+    "look": "film",
+    "transitions": [
+      "fade",
+      "blur"
+    ],
+    "beatZoom": false,
+    "dropHit": false,
+    "speedRamp": false,
+    "vignette": true,
+    "grain": true
+  },
+  "stickers": [
+    {
+      "id": "heart",
+      "x": 0.82,
+      "y": 0.72,
+      "size": 0.16,
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "piano-slowed-reverb",
+  "previewUrl": "previews/zusammen-gross-geworden.mp4",
+  "thumbnailUrl": "previews/zusammen-gross-geworden.jpg",
+  "previewDurationSec": 16.57
+}
