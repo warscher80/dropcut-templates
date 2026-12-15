@@ -15,7 +15,7 @@
   ],
   "source": "Pet-Reel-Format („Darf ich vorstellen“-Hook, Pop-Zooms auf die Reaktionen).",
   "durationSec": {
-    "min": 8.0,
+    "min": 8,
     "target": 11.5,
     "max": 15.5
   },
@@ -205,8 +205,8 @@
       "beatPulse": true
     }
   ],
-  "suggestedTrackId": "happy-hip-hop",
+  "suggestedTrackId": "chill-hip-hop",
   "previewUrl": "previews/haustier-star.mp4",
   "thumbnailUrl": "previews/haustier-star.jpg",
-  "previewDurationSec": 11.17
+  "previewDurationSec": 9.23
 }
