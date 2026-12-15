@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-15",
+  "id": "haustier-star",
+  "name": "Haustier-Star",
+  "icon": "🐶",
+  "tagline": "Dein Tier, groß rausgebracht",
+  "description": "Süßer Hook-Text, warme Farben, Pop-Zooms auf die besten Blicke und ein Herz zum Schluss. Für Hund, Katze, Hamster und alles mit Fell. Ca. 12 s.",
+  "tags": [
+    "haustier",
+    "hund",
+    "katze",
+    "süß"
+  ],
+  "source": "Pet-Reel-Format („Darf ich vorstellen“-Hook, Pop-Zooms auf die Reaktionen).",
+  "durationSec": {
+    "min": 8.0,
+    "target": 11.5,
+    "max": 15.5
+  },
+  "bpmRange": [
+    85,
+    130
+  ],
+  "idealBpm": 104,
+  "category": "hook",
+  "clips": {
+    "min": 3,
+    "ideal": 7,
+    "max": 9
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1.2
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.4
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 6,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "vivid"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.5
+      },
+      "look": "warm",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1
+        },
+        {
+          "at": 0.5,
+          "speed": 0.6
+        }
+      ]
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Darf ich vorstellen",
+      "startBeat": 0,
+      "lengthBeats": 8,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 100,
+        "animation": "slideUp",
+        "preset": "box"
+      },
+      "slot": "hook"
+    },
+    {
+      "text": "der Star",
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "color": "#FFD166",
+        "strokeColor": "#000000",
+        "sizePx": 140,
+        "animation": "pop",
+        "preset": "box"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.9,
+    "look": "warm",
+    "transitions": [
+      "flash",
+      "whip",
+      "zoom"
+    ]
+  },
+  "stickers": [
+    {
+      "id": "heart",
+      "x": 0.8,
+      "y": 0.74,
+      "size": 0.2,
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "beatPulse": true
+    },
+    {
+      "id": "crown",
+      "x": 0.5,
+      "y": 0.2,
+      "size": 0.22,
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "happy-hip-hop",
+  "previewUrl": "previews/haustier-star.mp4",
+  "thumbnailUrl": "previews/haustier-star.jpg",
+  "previewDurationSec": 11.17
+}

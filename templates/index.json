@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-15",
   "templates": [
     {
@@ -22,6 +22,33 @@
       "thumbnailUrl": "previews/before-after.jpg"
     },
     {
+      "id": "countdown-321",
+      "name": "3-2-1 Countdown",
+      "file": "countdown-321.json",
+      "updatedAt": "2026-12-15",
+      "category": "hook",
+      "previewUrl": "previews/countdown-321.mp4",
+      "thumbnailUrl": "previews/countdown-321.jpg"
+    },
+    {
+      "id": "food-moment",
+      "name": "Food in 10 s",
+      "file": "food-moment.json",
+      "updatedAt": "2026-12-15",
+      "category": "beat",
+      "previewUrl": "previews/food-moment.mp4",
+      "thumbnailUrl": "previews/food-moment.jpg"
+    },
+    {
+      "id": "freunde-dump",
+      "name": "Freunde-Dump",
+      "file": "freunde-dump.json",
+      "updatedAt": "2026-12-15",
+      "category": "slideshow",
+      "previewUrl": "previews/freunde-dump.mp4",
+      "thumbnailUrl": "previews/freunde-dump.jpg"
+    },
+    {
       "id": "fuenf-phasen",
       "name": "5 Phasen",
       "file": "fuenf-phasen.json",
@@ -39,6 +66,24 @@
       "category": "beat",
       "previewUrl": "previews/gefuehl-slow-reveal.mp4",
       "thumbnailUrl": "previews/gefuehl-slow-reveal.jpg"
+    },
+    {
+      "id": "glow-up",
+      "name": "Glow-Up",
+      "file": "glow-up.json",
+      "updatedAt": "2026-12-15",
+      "category": "before-after",
+      "previewUrl": "previews/glow-up.mp4",
+      "thumbnailUrl": "previews/glow-up.jpg"
+    },
+    {
+      "id": "haustier-star",
+      "name": "Haustier-Star",
+      "file": "haustier-star.json",
+      "updatedAt": "2026-12-15",
+      "category": "hook",
+      "previewUrl": "previews/haustier-star.mp4",
+      "thumbnailUrl": "previews/haustier-star.jpg"
     },
     {
       "id": "hook-drop-12s",
@@ -90,6 +135,33 @@
       "trendWeek": "2026-W48"
     },
     {
+      "id": "outfit-check",
+      "name": "Outfit-Check",
+      "file": "outfit-check.json",
+      "updatedAt": "2026-12-15",
+      "category": "beat",
+      "previewUrl": "previews/outfit-check.mp4",
+      "thumbnailUrl": "previews/outfit-check.jpg"
+    },
+    {
+      "id": "pov-moment",
+      "name": "POV-Moment",
+      "file": "pov-moment.json",
+      "updatedAt": "2026-12-15",
+      "category": "hook",
+      "previewUrl": "previews/pov-moment.mp4",
+      "thumbnailUrl": "previews/pov-moment.jpg"
+    },
+    {
+      "id": "reise-recap",
+      "name": "Reise-Recap",
+      "file": "reise-recap.json",
+      "updatedAt": "2026-12-15",
+      "category": "slideshow",
+      "previewUrl": "previews/reise-recap.mp4",
+      "thumbnailUrl": "previews/reise-recap.jpg"
+    },
+    {
       "id": "slideshow-fastcut",
       "name": "Fast-Cut Slideshow",
       "file": "slideshow-fastcut.json",
@@ -137,6 +209,25 @@
       "previewUrl": "previews/weihnachts-switch.mp4",
       "thumbnailUrl": "previews/weihnachts-switch.jpg",
       "trendWeek": "2026-W49"
+    },
+    {
+      "id": "wintermagie",
+      "name": "Wintermagie",
+      "file": "wintermagie.json",
+      "updatedAt": "2026-12-15",
+      "category": "beat",
+      "previewUrl": "previews/wintermagie.mp4",
+      "thumbnailUrl": "previews/wintermagie.jpg",
+      "trendWeek": "2026-W51"
+    },
+    {
+      "id": "workout-power",
+      "name": "Power-Workout",
+      "file": "workout-power.json",
+      "updatedAt": "2026-12-15",
+      "category": "velocity",
+      "previewUrl": "previews/workout-power.mp4",
+      "thumbnailUrl": "previews/workout-power.jpg"
     },
     {
       "id": "zeig-das-keinem",

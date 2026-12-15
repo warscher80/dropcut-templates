@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-15",
+  "trendWeek": "2026-W51",
+  "id": "wintermagie",
+  "name": "Wintermagie",
+  "icon": "❄️",
+  "tagline": "Kalte Farben, warme Momente",
+  "description": "Kühler Look, weiche Überblendungen im Aufbau, auf dem Drop Funkel-Blitz und ein warmes Schlussbild. Für Schnee, Weihnachtsmarkt, Winterspaziergang. Ca. 14 s.",
+  "tags": [
+    "winter",
+    "schnee",
+    "weihnachten",
+    "dezember",
+    "trend"
+  ],
+  "source": "Saisonales Winter-Format (Reels/TikTok Dezember: Schnee-/Lichter-Montagen im kühlen Look).",
+  "durationSec": {
+    "min": 9.1,
+    "target": 13.0,
+    "max": 17.6
+  },
+  "bpmRange": [
+    70,
+    120
+  ],
+  "idealBpm": 92,
+  "category": "beat",
+  "clips": {
+    "min": 4,
+    "ideal": 7,
+    "max": 9
+  },
+  "music": {
+    "startAt": "bestSection",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1.5
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "look": "cool"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "cool"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.5
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "cool"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.25
+      },
+      "look": "cool"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "look": "cool"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1
+        },
+        {
+          "at": 0.5,
+          "speed": 0.6
+        }
+      ]
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Winter, du hast es",
+      "startBeat": 0,
+      "lengthBeats": 8,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 100,
+        "animation": "typewriter",
+        "preset": "box"
+      },
+      "slot": "hook"
+    },
+    {
+      "text": "magisch",
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "position": "center",
+      "style": {
+        "color": "#BDE0FE",
+        "strokeColor": "#000000",
+        "sizePx": 150,
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#8ECAE6"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.8,
+    "look": "cool",
+    "transitions": [
+      "fade",
+      "flash",
+      "zoom"
+    ]
+  },
+  "stickers": [
+    {
+      "id": "sparkles",
+      "x": 0.8,
+      "y": 0.25,
+      "size": 0.2,
+      "startBeat": 8,
+      "lengthBeats": 12,
+      "beatPulse": true
+    },
+    {
+      "id": "star",
+      "x": 0.2,
+      "y": 0.7,
+      "size": 0.14,
+      "startBeat": 10,
+      "lengthBeats": 10,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "christmas-piano",
+  "previewUrl": "previews/wintermagie.mp4",
+  "thumbnailUrl": "previews/wintermagie.jpg",
+  "previewDurationSec": 12
+}

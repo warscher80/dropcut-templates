@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-15",
+  "id": "reise-recap",
+  "name": "Reise-Recap",
+  "icon": "✈️",
+  "tagline": "Ganzer Urlaub in 15 Sekunden",
+  "description": "Viele kurze Shots im Takt, Film-Look mit Korn, Whip-Schnitte zwischen den Orten und ein ruhiges Schlussbild. Für Urlaub, Wochenendtrip, Roadtrip. Ca. 15 s.",
+  "tags": [
+    "reise",
+    "urlaub",
+    "travel",
+    "recap",
+    "photo dump"
+  ],
+  "source": "Travel-Recap / „Photo Dump“-Format (Reels/TikTok: 1-Beat-Schnitte über viele Orte, Film-Look).",
+  "durationSec": {
+    "min": 8.4,
+    "target": 12.0,
+    "max": 16.2
+  },
+  "bpmRange": [
+    95,
+    140
+  ],
+  "idealBpm": 120,
+  "category": "slideshow",
+  "clips": {
+    "min": 6,
+    "ideal": 12,
+    "max": 16
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 4,
+    "fadeOutSec": 1.5
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 2,
+      "clip": "best",
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.4
+        }
+      ]
+    },
+    {
+      "startBeat": 2,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 6,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 9,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 11,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 13,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 15,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 17,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 18,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 19,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1
+        },
+        {
+          "at": 0.5,
+          "speed": 0.6
+        }
+      ]
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Wo war ich?",
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 110,
+        "animation": "slideUp",
+        "preset": "box"
+      },
+      "slot": "hook"
+    },
+    {
+      "text": "nochmal bitte",
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "position": "bottom",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 100,
+        "animation": "typewriter",
+        "preset": "outline"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.9,
+    "look": "film",
+    "transitions": [
+      "whip",
+      "flash",
+      "zoom"
+    ],
+    "grain": true
+  },
+  "stickers": [
+    {
+      "id": "star",
+      "x": 0.82,
+      "y": 0.2,
+      "size": 0.18,
+      "startBeat": 0,
+      "lengthBeats": 8,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "hectic-trip",
+  "previewUrl": "previews/reise-recap.mp4",
+  "thumbnailUrl": "previews/reise-recap.jpg",
+  "previewDurationSec": 11.07
+}

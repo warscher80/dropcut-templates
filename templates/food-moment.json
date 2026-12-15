@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-15",
+  "id": "food-moment",
+  "name": "Food in 10 s",
+  "icon": "🍕",
+  "tagline": "Zutaten, Zoom, Biss",
+  "description": "Kurze Schnitte auf die Zubereitung, Zoom-Punch auf jeden Takt, auf dem Drop das fertige Essen in warmen Farben. Für Rezepte, Restaurants, Kochabende. Ca. 10 s.",
+  "tags": [
+    "food",
+    "essen",
+    "rezept",
+    "kochen"
+  ],
+  "source": "Food-Reel-Format (schnelle Zubereitungs-Schnitte im Takt, „Money Shot“ auf dem Drop).",
+  "durationSec": {
+    "min": 6.9,
+    "target": 9.8,
+    "max": 13.2
+  },
+  "bpmRange": [
+    90,
+    130
+  ],
+  "idealBpm": 110,
+  "category": "beat",
+  "clips": {
+    "min": 4,
+    "ideal": 8,
+    "max": 10
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 1,
+      "clip": "best",
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 1,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 2,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 3,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 5,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 6,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 7,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.5
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.9
+        }
+      ],
+      "look": "warm",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1
+        },
+        {
+          "at": 0.5,
+          "speed": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "So einfach geht das",
+      "startBeat": 0,
+      "lengthBeats": 8,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 96,
+        "animation": "slideUp",
+        "preset": "box"
+      },
+      "slot": "hook"
+    },
+    {
+      "text": "LECKER",
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "position": "center",
+      "style": {
+        "color": "#FFD166",
+        "strokeColor": "#000000",
+        "sizePx": 170,
+        "animation": "pop",
+        "preset": "box"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1.0,
+    "look": "warm",
+    "transitions": [
+      "flash",
+      "whip",
+      "zoom"
+    ],
+    "vignette": true
+  },
+  "stickers": [
+    {
+      "id": "fire",
+      "x": 0.8,
+      "y": 0.72,
+      "size": 0.2,
+      "startBeat": 8,
+      "lengthBeats": 6,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "funk-meister",
+  "previewUrl": "previews/food-moment.mp4",
+  "thumbnailUrl": "previews/food-moment.jpg",
+  "previewDurationSec": 11.13
+}

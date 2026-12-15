@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-15",
+  "id": "pov-moment",
+  "name": "POV-Moment",
+  "icon": "👀",
+  "tagline": "POV-Text oben, Gefühl im Bild",
+  "description": "Ein großer POV-Satz als Hook, ruhige lange Shots im Aufbau, ab dem Drop kürzere Schnitte mit leichtem Zoom. Für Alltagsmomente, Erinnerungen und Insider. Ca. 14 s.",
+  "tags": [
+    "pov",
+    "hook",
+    "storytime",
+    "trend"
+  ],
+  "source": "POV-Format (TikTok/Reels: „POV: …“-Hook als Text, 2023–2026 dauerhaft unter den häufigsten Hook-Formaten).",
+  "durationSec": {
+    "min": 9.3,
+    "target": 13.3,
+    "max": 18.0
+  },
+  "bpmRange": [
+    70,
+    120
+  ],
+  "idealBpm": 90,
+  "category": "hook",
+  "clips": {
+    "min": 3,
+    "ideal": 6,
+    "max": 8
+  },
+  "music": {
+    "startAt": "bestSection",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1.5
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "best",
+      "look": "warm"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.5
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      }
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.4
+        }
+      ]
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1
+        },
+        {
+          "at": 0.5,
+          "speed": 0.6
+        }
+      ]
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "POV: genau dieser Moment",
+      "startBeat": 0,
+      "lengthBeats": 8,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 92,
+        "animation": "typewriter",
+        "preset": "box"
+      },
+      "slot": "hook"
+    },
+    {
+      "text": "für immer",
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "position": "bottom",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 110,
+        "animation": "slideUp",
+        "preset": "outline"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.8,
+    "look": "film",
+    "transitions": [
+      "fade",
+      "zoom",
+      "whip"
+    ],
+    "grain": true
+  },
+  "stickers": [
+    {
+      "id": "heart",
+      "x": 0.82,
+      "y": 0.78,
+      "size": 0.16,
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "crossed-path",
+  "previewUrl": "previews/pov-moment.mp4",
+  "thumbnailUrl": "previews/pov-moment.jpg",
+  "previewDurationSec": 12.3
+}

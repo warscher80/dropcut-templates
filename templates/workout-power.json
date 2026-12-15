@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "aspect": "9:16",
+  "updatedAt": "2026-12-15",
+  "id": "workout-power",
+  "name": "Power-Workout",
+  "icon": "💪",
+  "tagline": "Hart, schnell, schwarz-weiß",
+  "description": "Harte Schnitte mit Wackeln auf jedem Beat, Kontrast-Schwarzweiß, Zeitlupe vor dem Drop und volle Wucht danach. Für Gym, Sport, Training, Wettkampf. Ca. 12 s.",
+  "tags": [
+    "gym",
+    "workout",
+    "sport",
+    "motivation"
+  ],
+  "source": "Gym-Edit-Format (Phonk/Metal-Edits mit Shake, S/W-Kontrast und Zeitlupe vor dem Drop).",
+  "durationSec": {
+    "min": 7.2,
+    "target": 10.3,
+    "max": 13.9
+  },
+  "bpmRange": [
+    120,
+    170
+  ],
+  "idealBpm": 140,
+  "category": "velocity",
+  "clips": {
+    "min": 4,
+    "ideal": 9,
+    "max": 12
+  },
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 12,
+    "fadeOutSec": 0.8
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 2,
+      "clip": "best",
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.4
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 2,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.35
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.35
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 6,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.35
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 2,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "shake",
+          "intensity": 0.35
+        }
+      ],
+      "look": "bw"
+    },
+    {
+      "startBeat": 10,
+      "lengthBeats": 2,
+      "clip": "same",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "look": "bw",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1
+        },
+        {
+          "at": 0.25,
+          "speed": 0.35
+        }
+      ]
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 13,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 14,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 15,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 17,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 18,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 19,
+      "lengthBeats": 1,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        },
+        {
+          "type": "shake",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "glitch",
+        "durationBeats": 0.5
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ]
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Keine Ausreden",
+      "startBeat": 0,
+      "lengthBeats": 6,
+      "position": "top",
+      "style": {
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "sizePx": 120,
+        "animation": "slideUp",
+        "preset": "box"
+      },
+      "slot": "hook"
+    },
+    {
+      "text": "LOS",
+      "startBeat": 12,
+      "lengthBeats": 2,
+      "position": "center",
+      "style": {
+        "color": "#FF3B30",
+        "strokeColor": "#000000",
+        "sizePx": 220,
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FF3B30"
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1.4,
+    "look": "bwpunch",
+    "transitions": [
+      "flash",
+      "glitch",
+      "whip"
+    ],
+    "dropHit": true
+  },
+  "stickers": [
+    {
+      "id": "bolt",
+      "x": 0.82,
+      "y": 0.26,
+      "size": 0.2,
+      "startBeat": 12,
+      "lengthBeats": 10,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "synth-metal",
+  "previewUrl": "previews/workout-power.mp4",
+  "thumbnailUrl": "previews/workout-power.jpg",
+  "previewDurationSec": 7.97
+}
