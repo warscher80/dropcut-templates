@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "id": "erfolge-2026",
+  "name": "Erfolge 2026",
+  "icon": "🎂",
+  "tagline": "Deine 5 besten Momente des Jahres im Takt",
+  "description": "Inspiriert vom viralen 2026-Accomplishment-Cake-Trend: Zeig deine fünf größten Erfolge oder Highlights des Jahres nacheinander im warmen Film-Look, bis zum großen Danke-2026-Finale.",
+  "tags": [
+    "2026",
+    "erfolge",
+    "recap",
+    "meilensteine",
+    "slideshow"
+  ],
+  "updatedAt": "2026-12-21",
+  "source": "Chatfuel Instagram Reels Trends (15.12.2026, The 2026 Accomplishment Cake, u. a. @megg_allred 558K Aufrufe): https://chatfuel.com/blog/instagram-reels-trends",
+  "aspect": "9:16",
+  "durationSec": {
+    "min": 9,
+    "target": 12.5,
+    "max": 18
+  },
+  "bpmRange": [
+    95,
+    135
+  ],
+  "idealBpm": 115,
+  "category": "slideshow",
+  "clips": {
+    "min": 4,
+    "ideal": 6,
+    "max": 7
+  },
+  "trendWeek": "2026-W52",
+  "music": {
+    "startAt": "bestSection",
+    "dropAtBeat": 18,
+    "fadeOutSec": 1.2
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "warm"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 2.5,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 6.5,
+      "lengthBeats": 2.5,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.45
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 9,
+      "lengthBeats": 3,
+      "clip": "next",
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.5
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 3,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.55
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 15,
+      "lengthBeats": 3,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.6
+        }
+      ],
+      "look": "warm"
+    },
+    {
+      "startBeat": 18,
+      "lengthBeats": 6,
+      "clip": "best",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.75
+        }
+      ],
+      "look": "vivid"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Meine Erfolge 2026",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 3.75,
+      "position": "top",
+      "style": {
+        "sizePx": 98,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "slideUp",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "1",
+      "startBeat": 4,
+      "lengthBeats": 2.25,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFE082",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "outline"
+      }
+    },
+    {
+      "text": "2",
+      "startBeat": 6.5,
+      "lengthBeats": 2.25,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFE082",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "outline"
+      }
+    },
+    {
+      "text": "3",
+      "startBeat": 9,
+      "lengthBeats": 2.75,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFE082",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "outline"
+      }
+    },
+    {
+      "text": "4",
+      "startBeat": 12,
+      "lengthBeats": 2.75,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFE082",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "outline"
+      }
+    },
+    {
+      "text": "5",
+      "startBeat": 15,
+      "lengthBeats": 2.75,
+      "position": "top",
+      "style": {
+        "sizePx": 120,
+        "color": "#FFE082",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "outline"
+      }
+    },
+    {
+      "text": "Danke 2026",
+      "startBeat": 18,
+      "lengthBeats": 6,
+      "position": "center",
+      "style": {
+        "sizePx": 128,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FFC857",
+        "beatPulse": true
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 0.75,
+    "look": "film",
+    "transitions": [
+      "fade",
+      "zoom",
+      "flash"
+    ],
+    "beatZoom": true,
+    "dropHit": true,
+    "speedRamp": false,
+    "vignette": true,
+    "grain": true
+  },
+  "stickers": [
+    {
+      "id": "sparkles",
+      "x": 0.82,
+      "y": 0.24,
+      "size": 0.18,
+      "startBeat": 18,
+      "lengthBeats": 6,
+      "beatPulse": true
+    },
+    {
+      "id": "star",
+      "x": 0.18,
+      "y": 0.75,
+      "size": 0.14,
+      "startBeat": 18,
+      "lengthBeats": 6,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "inspiration-pop",
+  "previewUrl": "previews/erfolge-2026.mp4",
+  "thumbnailUrl": "previews/erfolge-2026.jpg",
+  "previewDurationSec": 12
+}

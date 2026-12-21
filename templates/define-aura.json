@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "define-aura",
+  "name": "Definiere Aura",
+  "icon": "⚡",
+  "tagline": "Ruhiger Aufbau, dann maximaler Aura-Drop",
+  "description": "Der aktuelle Define-Aura-Trend: Erst ein cooler, reduzierter Aufbau mit dem Hook „Definiere Aura:“, dann knallt der Drop mit Blitz, Zoom-Punch und schnellen Power-Cuts rein.",
+  "tags": [
+    "aura",
+    "trend",
+    "drop",
+    "beat",
+    "confidence"
+  ],
+  "updatedAt": "2026-12-21",
+  "source": "Virlo Instagram & TikTok Trends (21.12.2026, Define Aura, +61% vs. Vorwoche, 34,7 Mio. Aufrufe): https://virlo.ai/trends/define-aura",
+  "aspect": "9:16",
+  "durationSec": {
+    "min": 8,
+    "target": 11.5,
+    "max": 16
+  },
+  "bpmRange": [
+    110,
+    150
+  ],
+  "idealBpm": 128,
+  "category": "beat",
+  "clips": {
+    "min": 3,
+    "ideal": 5,
+    "max": 6
+  },
+  "trendWeek": "2026-W52",
+  "music": {
+    "startAt": "firstDrop",
+    "dropAtBeat": 8,
+    "fadeOutSec": 1
+  },
+  "segments": [
+    {
+      "startBeat": 0,
+      "lengthBeats": 4,
+      "clip": "next",
+      "speed": 0.85,
+      "transitionIn": {
+        "type": "fade",
+        "durationBeats": 0.5
+      },
+      "look": "dim"
+    },
+    {
+      "startBeat": 4,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "cut",
+        "durationBeats": 0.25
+      },
+      "look": "cool",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1
+        },
+        {
+          "at": 0.5,
+          "speed": 0.55
+        }
+      ]
+    },
+    {
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.9
+        },
+        {
+          "type": "shake",
+          "intensity": 0.6
+        }
+      ],
+      "look": "vivid",
+      "speedRamp": [
+        {
+          "at": 0,
+          "speed": 1.6
+        },
+        {
+          "at": 0.4,
+          "speed": 0.7
+        }
+      ]
+    },
+    {
+      "startBeat": 12,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "whip",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.75
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 16,
+      "lengthBeats": 4,
+      "clip": "next",
+      "transitionIn": {
+        "type": "zoom",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.8
+        }
+      ],
+      "look": "vivid"
+    },
+    {
+      "startBeat": 20,
+      "lengthBeats": 4,
+      "clip": "best",
+      "transitionIn": {
+        "type": "flash",
+        "durationBeats": 0.25
+      },
+      "effects": [
+        {
+          "type": "zoomPunch",
+          "intensity": 0.85
+        }
+      ],
+      "look": "vivid"
+    }
+  ],
+  "textOverlays": [
+    {
+      "text": "Definiere Aura:",
+      "slot": "hook",
+      "startBeat": 0,
+      "lengthBeats": 7.5,
+      "position": "top",
+      "style": {
+        "sizePx": 108,
+        "color": "#FFFFFF",
+        "strokeColor": "#000000",
+        "animation": "slideUp",
+        "preset": "box"
+      }
+    },
+    {
+      "text": "GENAU DAS",
+      "startBeat": 8,
+      "lengthBeats": 4,
+      "position": "center",
+      "style": {
+        "sizePx": 130,
+        "color": "#FFD166",
+        "strokeColor": "#000000",
+        "animation": "pop",
+        "preset": "neon",
+        "accentColor": "#FF9F1C",
+        "beatPulse": true
+      }
+    }
+  ],
+  "fx": {
+    "intensity": 1.1,
+    "look": "tealorange",
+    "transitions": [
+      "flash",
+      "whip",
+      "zoom",
+      "rgbsplit"
+    ],
+    "beatZoom": true,
+    "dropHit": true,
+    "speedRamp": true,
+    "vignette": true,
+    "grain": false
+  },
+  "stickers": [
+    {
+      "id": "crown",
+      "x": 0.82,
+      "y": 0.24,
+      "size": 0.18,
+      "startBeat": 8,
+      "lengthBeats": 16,
+      "beatPulse": true
+    },
+    {
+      "id": "bolt",
+      "x": 0.18,
+      "y": 0.76,
+      "size": 0.15,
+      "startBeat": 8,
+      "lengthBeats": 12,
+      "beatPulse": true
+    }
+  ],
+  "suggestedTrackId": "drift-phonk",
+  "previewUrl": "previews/define-aura.mp4",
+  "thumbnailUrl": "previews/define-aura.jpg",
+  "previewDurationSec": 15
+}
